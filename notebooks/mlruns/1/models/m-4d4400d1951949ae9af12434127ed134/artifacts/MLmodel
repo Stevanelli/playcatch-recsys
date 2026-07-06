@@ -1,0 +1,15 @@
+artifact_path: file:d:/playcatch-recsys/notebooks/mlruns/1/models/m-4d4400d1951949ae9af12434127ed134/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-4d4400d1951949ae9af12434127ed134
+model_size_bytes: 7210
+model_uuid: m-4d4400d1951949ae9af12434127ed134
+prompts: null
+run_id: e97e2fe4a0d64e6483550d6f87c14b11
+utc_time_created: '2026-07-06 21:12:55.717302'
